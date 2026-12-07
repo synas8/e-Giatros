@@ -1,0 +1,312 @@
+.app-root {
+    -fx-background-color: #F4F7FA;
+    -fx-font-family: "Segoe UI", "Roboto", "Arial", sans-serif;
+    -fx-font-size: 14px;
+}
+
+.clean-scroll, .clean-scroll > .viewport {
+    -fx-background-color: #F4F7FA;
+}
+
+/* Επάνω μπάρα πλοήγησης */
+.top-nav {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #E2E8F0;
+    -fx-border-width: 0 0 1.5 0;
+}
+
+.logo-badge {
+    -fx-background-color: #1D5B9B;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 2 10 4 10;
+    -fx-background-radius: 8;
+}
+
+.logo-text {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1D5B9B;
+}
+
+.nav-btn {
+    -fx-background-color: transparent;
+    -fx-text-fill: #1A202C;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 18 10 18;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.nav-btn:hover {
+    -fx-background-color: #EBF4FF;
+}
+
+.nav-btn-active {
+    -fx-background-color: #1D5B9B;
+    -fx-text-fill: #FFFFFF;
+}
+
+.nav-btn-active:hover {
+    -fx-background-color: #174B80;
+}
+
+/* Τίτλοι & Κάρτες */
+.page-title {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1A202C;
+}
+
+.page-subtitle {
+    -fx-font-size: 15px;
+    -fx-text-fill: #475569;
+}
+
+.card-box {
+    -fx-background-color: #FFFFFF;
+    -fx-background-radius: 12;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 12;
+    -fx-border-width: 1;
+}
+
+.card-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1A202C;
+}
+
+.doctor-specialty {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1D5B9B;
+}
+
+.info-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #334155;
+}
+
+.info-text-bold {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1A202C;
+}
+
+.badge-eopyy {
+    -fx-background-color: #EBF4FF;
+    -fx-text-fill: #1D5B9B;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 4 10 4 10;
+    -fx-background-radius: 14;
+}
+
+.badge-private {
+    -fx-background-color: #F1F5F9;
+    -fx-text-fill: #475569;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 4 10 4 10;
+    -fx-background-radius: 14;
+}
+
+/* Κουμπιά (ύψος >= 42px για προσβασιμότητα) */
+.primary-btn {
+    -fx-background-color: #1D5B9B;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-min-height: 44px;
+    -fx-padding: 10 22 10 22;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.primary-btn:hover {
+    -fx-background-color: #174B80;
+}
+
+.secondary-btn {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1A202C;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-min-height: 42px;
+    -fx-padding: 8 18 8 18;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.secondary-btn:hover {
+    -fx-background-color: #F1F5F9;
+}
+
+.danger-btn {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #B91C1C;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-min-height: 44px;
+    -fx-padding: 10 20 10 20;
+    -fx-border-color: #B91C1C;
+    -fx-border-width: 1.5;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-cursor: hand;
+}
+
+.danger-btn:hover {
+    -fx-background-color: #FEF2F2;
+}
+
+.danger-btn:disabled {
+    -fx-opacity: 0.45;
+    -fx-cursor: default;
+}
+
+/* Πεδία φόρμας & Inline Errors */
+.field-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1A202C;
+}
+
+.helper-text {
+    -fx-font-size: 14px;
+    -fx-text-fill: #475569;
+}
+
+.form-control {
+    -fx-font-size: 14px;
+    -fx-min-height: 40px;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-border-color: #CBD5E1;
+    -fx-background-color: #FFFFFF;
+}
+
+.eopyy-check {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1A202C;
+}
+
+.error-field {
+    -fx-border-color: #B91C1C;
+    -fx-border-width: 2;
+    -fx-background-color: #FEF2F2;
+}
+
+.error-label {
+    -fx-text-fill: #B91C1C;
+    -fx-font-size: 13.5px;
+    -fx-font-weight: bold;
+}
+
+/* Κουμπιά ωρών (υποστήριξη δυσχρωματοψίας με εικονίδια + κείμενο) */
+.slot-btn {
+    -fx-font-size: 13.5px;
+    -fx-font-weight: bold;
+    -fx-text-alignment: center;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+}
+
+.slot-available {
+    -fx-background-color: #FFFFFF;
+    -fx-text-fill: #1A202C;
+    -fx-border-color: #94A3B8;
+}
+
+.slot-available:hover {
+    -fx-background-color: #EBF4FF;
+    -fx-border-color: #1D5B9B;
+}
+
+.slot-selected {
+    -fx-background-color: #1D5B9B;
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: #1D5B9B;
+}
+
+.slot-booked {
+    -fx-background-color: #F1F5F9;
+    -fx-text-fill: #64748B;
+    -fx-border-color: #CBD5E1;
+    -fx-opacity: 0.75;
+}
+
+/* Οθόνη Επιβεβαίωσης */
+.success-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #15803D;
+}
+
+.booking-code {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1D5B9B;
+}
+
+.detail-key {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #475569;
+}
+
+.detail-value {
+    -fx-font-size: 15px;
+    -fx-text-fill: #1A202C;
+}
+
+.info-banner {
+    -fx-background-color: #EBF4FF;
+    -fx-text-fill: #1E3A8A;
+    -fx-font-size: 14px;
+    -fx-padding: 12 16 12 16;
+    -fx-background-radius: 8;
+    -fx-border-color: #BFDBFE;
+    -fx-border-radius: 8;
+}
+
+/* Πίνακας Ραντεβού */
+.appointments-table {
+    -fx-font-size: 14px;
+    -fx-border-color: #CBD5E1;
+    -fx-border-radius: 8;
+}
+
+.appointments-table .column-header-background {
+    -fx-background-color: #E2E8F0;
+}
+
+.appointments-table .column-header .label {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1A202C;
+    -fx-padding: 10 8 10 8;
+}
+
+.appointments-table .table-row-cell {
+    -fx-cell-size: 42px;
+}
+
+.appointments-table .table-row-cell:odd {
+    -fx-background-color: #F8FAFC;
+}
+
+.appointments-table .table-row-cell:selected {
+    -fx-background-color: #EBF4FF;
+}
+
+.appointments-table .table-row-cell:selected .text {
+    -fx-fill: #1A202C;
+    -fx-font-weight: bold;
+}
